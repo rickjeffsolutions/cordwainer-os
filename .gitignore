@@ -1,0 +1,76 @@
+# cordwainer-os .gitignore
+# started this project in march, regretted it by april, shipping anyway
+
+# python stuff
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+venv_old/
+venv_backup_DO_NOT_DELETE/
+env/
+.env
+.venv
+pip-log.txt
+
+# node / frontend junk
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+build/
+.next/
+
+# this folder contains the ghosts of decisions past
+# hassan said he'd clean it up "after the demo"
+# that was november
+old_old_OLD_final_FINAL/
+
+# secrets — TODO: rotate these before we go to prod
+# (lena said it's fine, lena is wrong)
+.env.local
+.env.production
+config/secrets.yml
+credentials.json
+
+# editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# logs
+logs/
+*.log
+celery_*.log
+
+# database stuff
+*.sqlite3
+*.db
+db_snapshots/
+
+# uploads — do NOT commit customer shoe measurement photos again
+# see commit 3a7f91c if you want to understand why we have a policy now
+media/uploads/
+static/collected/
+
+# jest / pytest cache
+.pytest_cache/
+.coverage
+htmlcov/
+.jest-cache/
+
+# misc junk
+*.bak
+*.tmp
+scratch/
+wip/
+# вот это не трогай
+deprecated/

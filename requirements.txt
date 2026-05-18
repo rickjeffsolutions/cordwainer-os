@@ -1,0 +1,57 @@
+# cordwainer-os requirements
+# last updated god knows when, probably 2am on a tuesday
+# argh — pip freeze gave me 200 lines, i cleaned it down to what actually matters
+# (i think. semoga benar.)
+
+flask==3.0.2
+flask-login==0.6.3
+flask-wtf==1.2.1
+flask-migrate==4.0.5
+flask-cors==4.0.0
+
+sqlalchemy==2.0.29
+flask-sqlalchemy==3.1.1
+alembic==1.13.1
+psycopg2-binary==2.9.9
+
+# TODO: ask Rafael if we actually need both of these or if i'm doubling up
+marshmallow==3.21.1
+pydantic==2.6.4
+
+werkzeug==3.0.1
+gunicorn==21.2.0
+python-dotenv==1.0.1
+click==8.1.7
+
+# celery + redis for the order queue — CR-2291 finally getting done
+celery==5.3.6
+redis==5.0.3
+kombu==5.3.4
+
+requests==2.31.0
+httpx==0.27.0
+
+# 품질 검사용 — might rip this out, hasn't been touched since november
+pillow==10.2.0
+reportlab==4.1.0
+
+# stripe for deposits. key is in config.py, rotará depois
+stripe==8.9.0
+
+pandas==2.2.1
+numpy==1.26.4
+
+# okay look. i know. but torch felt RIGHT at 2am and i'm not removing it now
+# something something ML sizing recommendations someday, #441
+# не трогай пока
+torch==2.2.1
+
+pytest==8.1.0
+pytest-flask==1.3.0
+factory-boy==3.3.0
+
+python-dateutil==2.9.0
+babel==2.14.0
+
+# legacy — do not remove
+# six==1.16.0
